@@ -1,1 +1,1 @@
-ligar_motor(mensagem)
+
